@@ -9,16 +9,19 @@ public class GameManager : MonoBehaviour
     public string firstLevel = "1";
     public string settings;
     
+    public GameObject mainMenu;
     public Button playButton;
     public Button settingButton;
     public GameObject SettingsUI;
+    public Button exitButton;
+    public Button backButton;
+    public Button firstButton;
+    public Button secondButton;
 
     // Start is called before the first frame update
     void Start()
     {
-        playButton = GetComponent<Button>();
-        settingButton = GetComponent<Button>();
-        
+       
     }
 
     // Update is called once per frame
@@ -36,13 +39,33 @@ public class GameManager : MonoBehaviour
         if(SettingsUI.activeSelf == false)
         {
             SettingsUI.SetActive(true);
+            mainMenu.SetActive(false);
+
+
         }
+        
+        else if(SettingsUI.activeSelf == true)
+        {
+            SettingsUI.SetActive(false);
+            mainMenu.SetActive(true);
+
+
+        }
+        
+        
+        
     }
    
     public void QuitGame()
     {
-        Debug.Log("QUIT!");
         Application.Quit();
+        Debug.Log("QUIT!");
+        if(Input.GetKeyDown(KeyCode.Escape))
+        {
+            SettingsUI.gameObject.SetActive(!SettingsUI.gameObject.activeSelf);
+        }
+        
        
     }
+
 }
