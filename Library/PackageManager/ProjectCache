@@ -1,19 +1,19 @@
 m_ProjectFiles:
   m_ManifestFileStatus:
-    m_FilePath: /Users/studiogame/Documents/GitHub/Afterimage/Packages/manifest.json
+    m_FilePath: /Users/studiogame/Desktop/Afterimage/Afterimage/Packages/manifest.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639292419100000000
+      ticks: 639322654100000000
     m_Hash: 1927635052
   m_LockFileStatus:
-    m_FilePath: /Users/studiogame/Documents/GitHub/Afterimage/Packages/packages-lock.json
+    m_FilePath: /Users/studiogame/Desktop/Afterimage/Afterimage/Packages/packages-lock.json
     m_PathExists: 1
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639292419100000000
+      ticks: 639322654100000000
     m_Hash: 4039116639
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
@@ -25,7 +25,7 @@ m_PackageAssets:
       isDirectDependency: 1
       version: 3.0.9
       source: 1
-      resolvedPath: /Users/studiogame/Documents/GitHub/Afterimage/Library/PackageCache/com.unity.textmeshpro@3.0.9
+      resolvedPath: /Users/studiogame/Desktop/Afterimage/Afterimage/Library/PackageCache/com.unity.textmeshpro@3.0.9
       assetPath: Packages/com.unity.textmeshpro
       name: com.unity.textmeshpro
       displayName: TextMeshPro
@@ -217,7 +217,7 @@ m_PackageAssets:
       isDirectDependency: 0
       version: 1.0.0
       source: 2
-      resolvedPath: /Users/studiogame/Documents/GitHub/Afterimage/Library/PackageCache/com.unity.ugui@1.0.0
+      resolvedPath: /Users/studiogame/Desktop/Afterimage/Afterimage/Library/PackageCache/com.unity.ugui@1.0.0
       assetPath: Packages/com.unity.ugui
       name: com.unity.ugui
       displayName: Unity UI
@@ -283,7 +283,7 @@ m_PackageAssets:
       isDirectDependency: 0
       version: 1.0.0
       source: 2
-      resolvedPath: /Users/studiogame/Documents/GitHub/Afterimage/Library/PackageCache/com.unity.modules.ui@1.0.0
+      resolvedPath: /Users/studiogame/Desktop/Afterimage/Afterimage/Library/PackageCache/com.unity.modules.ui@1.0.0
       assetPath: Packages/com.unity.modules.ui
       name: com.unity.modules.ui
       displayName: UI
@@ -331,7 +331,7 @@ m_PackageAssets:
       isDirectDependency: 0
       version: 1.0.0
       source: 2
-      resolvedPath: /Users/studiogame/Documents/GitHub/Afterimage/Library/PackageCache/com.unity.modules.imgui@1.0.0
+      resolvedPath: /Users/studiogame/Desktop/Afterimage/Afterimage/Library/PackageCache/com.unity.modules.imgui@1.0.0
       assetPath: Packages/com.unity.modules.imgui
       name: com.unity.modules.imgui
       displayName: IMGUI
@@ -376,5 +376,5 @@ m_PackageAssets:
         path: 
   m_LocalPackages:
     m_LocalFileStatus: []
-m_ProjectPath: /Users/studiogame/Documents/GitHub/Afterimage/Packages
+m_ProjectPath: /Users/studiogame/Desktop/Afterimage/Afterimage/Packages
 m_EditorVersion: 2020.3.27f1 (e759542391ea)
